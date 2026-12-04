@@ -1,3 +1,10 @@
+## [5.0.4](https://github.com/SteamDeckHomebrew/decky-frontend-lib/compare/v5.0.3...v5.0.4) (2026-12-04)
+
+
+### Bug Fixes
+
+* **modulesystem:** fix f issue ([3ecb90d](https://github.com/SteamDeckHomebrew/decky-frontend-lib/commit/3ecb90d86baef868da80f71025e5e4be720461c6))
+
 ## [5.0.3](https://github.com/SteamDeckHomebrew/decky-frontend-lib/compare/v5.0.2...v5.0.3) (2026-12-04)
 
 
