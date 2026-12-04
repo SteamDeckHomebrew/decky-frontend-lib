@@ -1,3 +1,10 @@
+## [5.0.3](https://github.com/SteamDeckHomebrew/decky-frontend-lib/compare/v5.0.2...v5.0.3) (2026-12-04)
+
+
+### Bug Fixes
+
+* **panel:** fix PanelSection ([3fe09da](https://github.com/SteamDeckHomebrew/decky-frontend-lib/commit/3fe09daf9f2b01f39c0b537a42dc78ed62d1ef53))
+
 ## [5.0.2](https://github.com/SteamDeckHomebrew/decky-frontend-lib/compare/v5.0.1...v5.0.2) (2026-11-24)
 
 
