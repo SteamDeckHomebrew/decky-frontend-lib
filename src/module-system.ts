@@ -83,7 +83,7 @@ async function processScope(file: string, mod: Module) {
         if (scope) {
           logger.debug(`Scope resolved for ${file} in ${performance.now() - startTime}ms`);
           moduleScopes.set(file, scope?.object);
-          if (scope?.object?.__vite__mapDeps) await processModuleDeps(scope.object.__vite__mapDeps.f);
+          if (scope?.object?.__vite__mapDeps?.f) await processModuleDeps(scope.object.__vite__mapDeps.f);
           break;
         } else {
           logger.debug(`No scope found for ${file} try ${tries} in ${performance.now() - startTime}ms export used:`, exp);
