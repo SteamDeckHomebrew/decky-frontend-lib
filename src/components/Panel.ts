@@ -16,7 +16,7 @@ export interface PanelSectionProps {
   children?: ReactNode;
 }
 
-export const PanelSection = findVar((v: Var) => typeof v == "function" && createPropListRegex(["title", "children"], true).test(v.toString())) as FC<PanelSectionProps>;
+export const PanelSection = findVar((v: Var) => typeof v == "function" && createPropListRegex(["title", "children"], true, true).test(v.toString()) && v.toString().includes(".spinner")) as FC<PanelSectionProps>;
 
 export type PanelSectionRowProps = Parameters<typeof PanelSectionRow>[0];
 // export const PanelSectionRow = Object.values(mod).filter(

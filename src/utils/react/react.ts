@@ -20,7 +20,7 @@ declare global {
  * @param {string[]} propList Ordererd list of properties to search for
  * @returns {RegExp} RegEx to call .test(component.toString()) on
  */
-export function createPropListRegex(propList: string[], fromStart: boolean = true): RegExp {
+export function createPropListRegex(propList: string[], fromStart: boolean = true, toEnd: boolean = false): RegExp {
   let regexString = fromStart ? "(?:const|let)\{" : "";
   propList.forEach((prop: any, propIdx) => {
     regexString += `"?${prop}"?:[a-zA-Z_$]{1,2}`;
@@ -28,6 +28,7 @@ export function createPropListRegex(propList: string[], fromStart: boolean = tru
       regexString += ",";
     }
   });
+  if (toEnd) regexString += "\}";
 
   // TODO provide a way to enable this
   // console.debug(`[DFL:Utils] createPropListRegex generated regex "${regexString}" for props`, propList);
