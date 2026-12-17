@@ -173,7 +173,7 @@ export declare class CAppDetailsStore {
    * @returns the provided app's custom logo position or `null` if not loaded
    * yet or `undefined` if not set.
    */
-  GetCustomLogoPosition(appid: number): LogoPosition | null | undefined;
+  GetCustomLogoPosition(overview: SteamAppOverview): LogoPosition | null | undefined;
 
   GetDescriptions(appid: number): AppDescription;
 
